@@ -113,6 +113,32 @@
   .chat small { font-size: 12px; color: var(--muted); }
   @media (min-width: 880px) { .screen { grid-template-columns: 1fr 1fr; } }
 
+  /* Weekend scenario */
+  .scenario { margin-top: 40px; background: var(--paper); border: 1px solid var(--line); border-radius: 20px; padding: 28px; display: grid; gap: 16px; }
+  .timeline { list-style: none; display: grid; gap: 16px; grid-template-columns: 1fr; }
+  .timeline li { display: grid; gap: 4px; padding-left: 18px; border-left: 3px solid var(--pink); min-width: 0; }
+  .timeline li:nth-child(2) { border-left-color: var(--red); }
+  .timeline li:nth-child(3) { border-left-color: var(--yellow); }
+  .timeline li:nth-child(4) { border-left-color: var(--ink); }
+  .timeline b { font-family: "Instrument Sans", sans-serif; font-size: 17px; }
+  .timeline span { color: var(--muted); font-size: 15px; }
+  .scenario small, .cand-card small { font-size: 12px; color: var(--muted); }
+  @media (min-width: 880px) { .timeline { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+  /* Example candidate summary */
+  .cand-card { background: var(--paper); border: 1px solid var(--line); border-radius: 24px; padding: 24px; display: grid; gap: 18px; min-width: 0; }
+  .cand-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+  .cand-head .tag { font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+  .cand-head h3 { font-size: 22px; font-weight: 700; }
+  .cand-head .status { background: #FDE8F0; color: var(--pink-deep); border: 1px solid #F7B6CE; font-weight: 700; font-size: 14px; padding: 6px 12px; border-radius: 999px; white-space: nowrap; }
+  .cand-rows { display: grid; gap: 0; }
+  .cand-rows div { display: flex; justify-content: space-between; gap: 16px; padding-block: 10px; border-bottom: 1px solid var(--line); font-size: 15px; }
+  .cand-rows dt { color: var(--muted); }
+  .cand-rows dd { font-weight: 600; text-align: right; }
+  .cand-foot { display: grid; gap: 2px; background: var(--wash); border-radius: 14px; padding: 14px 16px; }
+  .cand-foot b { font-family: "Instrument Sans", sans-serif; }
+  .cand-foot span { font-size: 14px; color: var(--muted); }
+
   /* FAQ */
   details { border-bottom: 1px solid var(--line); padding-block: 20px; }
   details summary { cursor: pointer; font-family: "Instrument Sans", sans-serif; font-weight: 700; font-size: 19px; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
@@ -210,6 +236,16 @@
         <p>Candidates who pass pick an interview slot on your coordinator's calendar. Reminders go out by text, and no-shows get rebooked automatically.</p>
       </article>
     </div>
+    <div class="scenario" aria-label="Example of a weekend applicant">
+      <p class="kicker" style="margin-bottom: 6px;">What that looks like on a weekend</p>
+      <ol class="timeline">
+        <li><b>Saturday, 9:00 p.m.</b><span>A caregiver applies to your ad from her phone. Your office is closed.</span></li>
+        <li><b>Minutes later</b><span>She gets a text, answers your screening questions, and meets your must-haves.</span></li>
+        <li><b>Saturday night</b><span>She picks Tuesday at 10:00 a.m. on your coordinator's calendar and gets a reminder before the interview.</span></li>
+        <li><b>Monday, 8:00 a.m.</b><span>Your coordinator opens the calendar and finds the interview booked, with her answers attached.</span></li>
+      </ol>
+      <small>An illustration of how the flow works, not a customer result.</small>
+    </div>
   </div>
 </section>
 
@@ -224,6 +260,7 @@
         <li>Weekend and shift availability</li>
         <li>Certifications such as CNA or HHA, and background check status</li>
         <li>Consent to automated calls and texts before any contact</li>
+        <li>Applicants are told up front they're texting an automated assistant</li>
       </ul>
     </div>
     <div class="chat" aria-label="Example applicant conversation">
@@ -237,6 +274,37 @@
   </div>
 </section>
 
+<section class="block wash" id="summary">
+  <div class="wrap screen">
+    <div>
+      <p class="kicker">What your coordinator receives</p>
+      <h2 class="display" style="font-size: clamp(30px, 3.6vw, 42px); line-height: 1.12; font-weight: 700;">Walk into every interview already knowing the answers.</h2>
+      <p style="margin-top: 16px; color: var(--muted); font-size: 18px;">Each booked interview comes with the applicant's screening answers, so your coordinator skips the basics and spends the 15 minutes on fit: how the caregiver treats people, and whether your clients would be in good hands.</p>
+    </div>
+    <article class="cand-card" aria-label="Example candidate summary">
+      <div class="cand-head">
+        <div>
+          <span class="tag">Example</span>
+          <h3>Applicant summary</h3>
+        </div>
+        <span class="status">Qualified</span>
+      </div>
+      <dl class="cand-rows">
+        <div><dt>Driver's license and car</dt><dd>Yes, own car</dd></div>
+        <div><dt>Weekend shifts</dt><dd>Yes, two or more a month</dd></div>
+        <div><dt>Certification</dt><dd>HHA</dd></div>
+        <div><dt>Background check</dt><dd>Willing to complete</dd></div>
+        <div><dt>Service area</dt><dd>Within 20 minutes of your clients</dd></div>
+      </dl>
+      <div class="cand-foot">
+        <b>Interview booked</b>
+        <span>Tuesday, 10:00 a.m. · 15 minutes · Reminder sent</span>
+      </div>
+      <small>Illustrative example. The questions and fields match your criteria.</small>
+    </article>
+  </div>
+</section>
+
 <section class="block" id="faq">
   <div class="wrap" style="max-width: 820px;">
     <div class="section-head">
@@ -244,6 +312,22 @@
       <h2>Good questions, plainly answered.</h2>
     </div>
     <details open>
+      <summary>Is this a fit for my agency?</summary>
+      <p>It's built for agencies that hire caregivers every month and lose hours chasing applicants who never call back. If you hire only a few caregivers a year, you probably don't need it, and we'll tell you so on the demo call.</p>
+    </details>
+    <details>
+      <summary>Will this replace my coordinator?</summary>
+      <p>No. It takes over the first contact, the basic screening and the scheduling. Your coordinator still runs every interview and makes every hiring decision.</p>
+    </details>
+    <details>
+      <summary>Will caregivers actually answer an automated text?</summary>
+      <p>Some won't, and no system reaches everyone. Texting reaches applicants on the phone they applied from, and they can answer on their own time, including evenings and weekends. Your pilot shows your real response rate before you commit to anything longer.</p>
+    </details>
+    <details>
+      <summary>How is this different from a job board or an applicant tracking system?</summary>
+      <p>Job boards bring you applicants, and an applicant tracking system stores them. We handle the step in between: the first contact, the screening and the booked interview. We work alongside the tools you already use rather than replacing them.</p>
+    </details>
+    <details>
       <summary>Do I have to replace my current scheduling software?</summary>
       <p>No. We connect to your calendar and the job boards and ad accounts you already use. Tell us what you run today and we will confirm the connection during setup.</p>
     </details>
