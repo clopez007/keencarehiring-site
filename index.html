@@ -113,6 +113,16 @@
   .chat small { font-size: 12px; color: var(--muted); }
   @media (min-width: 880px) { .screen { grid-template-columns: 1fr 1fr; } }
 
+  /* Value and affordability */
+  .value { display: grid; gap: 32px; align-items: center; }
+  .afford { background: var(--ink); color: #fff; border-radius: 22px; padding: 28px 30px; position: relative; overflow: hidden; min-width: 0; }
+  .afford::after { content: ""; position: absolute; right: -40px; bottom: -40px; width: 180px; height: 180px; border-radius: 50%; background: var(--yellow); opacity: .18; }
+  .afford h3 { font-size: 24px; font-weight: 700; margin-bottom: 14px; }
+  .afford ul { list-style: none; display: grid; gap: 10px; position: relative; z-index: 1; }
+  .afford li { font-size: 17px; color: #EDE9F2; }
+  .afford li::before { content: "\2713"; color: var(--yellow); font-weight: 700; margin-right: 10px; }
+  @media (min-width: 880px) { .value { grid-template-columns: 1.1fr 1fr; } }
+
   /* Weekend scenario */
   .scenario { margin-top: 40px; background: var(--paper); border: 1px solid var(--line); border-radius: 20px; padding: 28px; display: grid; gap: 16px; }
   .timeline { list-style: none; display: grid; gap: 16px; grid-template-columns: 1fr; }
@@ -193,8 +203,8 @@
   <div class="wrap hero-grid">
     <div>
       <p class="kicker">For home care agencies</p>
-      <h1>Caregiver applicants, screened and booked on your calendar while you sleep.</h1>
-      <p class="lede">We build an automated screening and booking system on top of the job ads you already run. Applicants are texted within minutes, screened against your criteria, and qualified candidates book interviews directly on your calendar. You keep control of your ad spend.</p>
+      <h1>Hire caregivers faster, so you can say yes to more clients.</h1>
+      <p class="lede">An affordable screening and booking system that works alongside your hiring team. Applicants are texted within minutes, day or night, screened against your criteria, and booked on your coordinator's calendar, so your team spends its time on interviews, not phone tag.</p>
       <div class="actions">
         <a class="btn btn-primary" href="#demo">Book a 15-minute demo</a>
         <a class="btn btn-ghost" href="#how">See how it works</a>
@@ -245,6 +255,25 @@
         <li><b>Monday, 8:00 a.m.</b><span>Your coordinator opens the calendar and finds the interview booked, with her answers attached.</span></li>
       </ol>
       <small>An illustration of how the flow works, not a customer result.</small>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="value">
+  <div class="wrap value">
+    <div>
+      <p class="kicker">Why it pays for itself</p>
+      <h2 class="display" style="font-size: clamp(30px, 3.6vw, 42px); line-height: 1.12; font-weight: 700;">Every unstaffed shift is a client you can't serve.</h2>
+      <p style="margin-top: 16px; color: var(--muted); font-size: 18px;">It means a visit you don't bill, or a family you send somewhere else. When your team stops chasing applicants, they can interview more caregivers and staff more of the hours your clients need.</p>
+    </div>
+    <div class="afford">
+      <h3>Built to be affordable</h3>
+      <ul>
+        <li>No retainer</li>
+        <li>No per-applicant fees</li>
+        <li>Ad spend at cost, in your own account</li>
+        <li>Cancel with 30 days' notice</li>
+      </ul>
     </div>
   </div>
 </section>
